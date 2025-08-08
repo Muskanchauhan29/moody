@@ -1,0 +1,112 @@
+.meditation-card {
+  display: flex;
+  flex-direction: column;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  text-decoration: none;
+  color: inherit;
+  height: 100%;
+  border-top: 4px solid var(--card-color);
+}
+
+.meditation-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card-content {
+  padding: 1.5rem;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-emoji {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.meditation-card h3 {
+  margin: 0 0 0.75rem 0;
+  color: #2d3748;
+  font-size: 1.25rem;
+}
+
+.meditation-card p {
+  margin: 0 0 1.25rem 0;
+  color: #4a5568;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  flex-grow: 1;
+}
+
+.card-duration {
+  display: flex;
+  align-items: center;
+  color: #718096;
+  font-size: 0.9rem;
+  margin-top: auto;
+}
+
+.card-duration span {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1.5rem;
+  background-color: #f8fafc;
+  border-top: 1px solid #edf2f7;
+}
+
+.mood-tag {
+  background-color: var(--card-color);
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: capitalize;
+  opacity: 0.9;
+}
+
+.start-button {
+  color: var(--card-color);
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+}
+
+.meditation-card:hover .start-button {
+  transform: translateX(3px);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .card-content {
+    padding: 1.25rem;
+  }
+  
+  .card-emoji {
+    font-size: 2rem;
+  }
+  
+  .meditation-card h3 {
+    font-size: 1.1rem;
+  }
+  
+  .meditation-card p {
+    font-size: 0.9rem;
+  }
+  
+  .card-footer {
+    padding: 0.6rem 1.25rem;
+  }
+}
